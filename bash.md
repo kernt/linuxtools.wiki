@@ -1,13 +1,6 @@
-
 # Bash tools
 
-
-
-
-* Apparix
-
-
-# Apparix
+## Apparix
 
 Apparix allows fast command-line file system navigation by bookmarking directories and jumping to a bookmark directly, 
 supported by tab completion. In its most powerful form it is used like this:
@@ -49,4 +42,8 @@ Edit /nfs/cvs/mic/mcl/TODO. Tab completion generates all files in the target dir
 Edit /nfs/cvs/mic/mcl/doc/TODO.
 `todo mcl todo mcl doc clog mcl`
 
-Edit `/nfs/cvs/mic/mcl/TODO`, `/nfs/cvs/mic/mcl/TODO`, `/nfs/cvs/mic/mcl/ChangeLog`, respectively. It depends on the user appreciation and needs whether such custom edit commands are useful or not. 
+Edit `/nfs/cvs/mic/mcl/TODO`, `/nfs/cvs/mic/mcl/TODO`, `/nfs/cvs/mic/mcl/ChangeLog`, respectively. It depends on the user appreciation and needs whether such custom edit commands are useful or not.
+
+
+## Helpful tools
+* [shellscriptbuilder](https://github.com/mpingu/shellscriptbuilder/blob/master/scriptbuilder.sh)
