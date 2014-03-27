@@ -1,5 +1,5 @@
 # Bash tools
-* [Apparix](https://github.com/kernt/linuxtools/wiki/_new?wiki[name]=Apparix)
+* [Apparix](https://github.com/kernt/linuxtools/wiki/Apparix)
 *
 
 ## Helpful tools (external) 
