@@ -5,17 +5,10 @@
 * [Apparix](https://github.com/kernt/linuxtools/wiki/Apparix)
 *
 
-## Helpful tools (external) 
-* [shellscriptbuilder](https://github.com/mpingu/shellscriptbuilder/blob/master/scriptbuilder.sh)
-
-
-## Bash template for header
-
 ## Environment for bash script
 * Variables for your Header
      * $DATE
      * $VERSION
-
 
 ##  cat for your bash script to configure Mysql. 
 
@@ -31,7 +24,7 @@ FLUSH PRIVILEGES ;
 EOF
 
 # Codeschnipsel
-## Neue große Daten finden
+## Neue große Daten finden hier z.b 10M
 
 find . -mount -mtime -2 -size +10M -exec du -m {} \; | sort -n
 
